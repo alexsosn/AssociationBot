@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using this metadata."
+type: software
+title: "AssociationBot: an association game chatbot for iOS"
+abstract: "An iOS chatbot that plays the association game, based on word embeddings and image recognition with a convolutional neural network."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+repository-code: "https://github.com/alexsosn/AssociationBot"
+license: Apache-2.0
+keywords:
+  - "chatbot"
+  - "word embeddings"
+  - "iOS"
